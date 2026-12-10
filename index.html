@@ -3,36 +3,37 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Ruoxuan Wu's networking and distributed computing coursework portfolio.">
-  <title>Ruoxuan Wu | CSI205TC Portfolio</title>
+  <meta name="description" content="Ruoxuan Wu, a data science undergraduate at XJTLU.">
+  <title>Ruoxuan Wu</title>
   <link rel="stylesheet" href="style.css">
-  <script src="main.js" defer></script>
 </head>
 <body>
   <main>
     <header>
-      <p class="course">CSI205TC · Networking and Distributed Computing</p>
       <h1>Ruoxuan Wu</h1>
-      <p class="intro">I am a third-year student at Xi’an Jiaotong-Liverpool University. I have enjoyed taking part in projects during my degree, especially working with others to solve problems. Outside class, I like listening to music and swimming.</p>
+      <dl class="profile">
+        <div><dt>Studying</dt><dd>Third-year Data Science student at XJTLU</dd></div>
+        <div><dt>Working on</dt><dd>A paper on cell segmentation in microscopy images</dd></div>
+        <div><dt>Off campus</dt><dd>Listening to music and swimming</dd></div>
+      </dl>
     </header>
-    <section aria-labelledby="coursework">
-      <h2 id="coursework">Selected coursework</h2>
-      <div class="projects">
-        <article>
-          <h3>Video over TCP and UDP</h3>
-          <p>I used Wireshark and application logs to examine how video frames travelled over TCP and UDP.</p>
-        </article>
-        <article>
-          <h3>Website network analysis</h3>
-          <p>I deployed this portfolio on GitHub Pages and examined DNS, network reachability and HTTPS traffic from an Ubuntu virtual machine.</p>
-        </article>
-        <article>
-          <h3>Distributed word count</h3>
-          <p>I ran the same word-count task with Hadoop Streaming and Spark, then checked that both produced the expected counts.</p>
-        </article>
-      </div>
-    </section>
-    <footer><button id="print-page" type="button">Print profile</button></footer>
+    <div class="details">
+      <section aria-labelledby="projects">
+        <h2 id="projects">Selected Projects</h2>
+        <ul>
+          <li><h3>Cell segmentation research</h3><p>Microscopy images, in progress</p></li>
+          <li><h3>Mathematical modelling</h3><p>Python and MATLAB</p></li>
+          <li><h3>Handwritten digit recognition</h3><p>MNIST</p></li>
+        </ul>
+      </section>
+      <section aria-labelledby="experience">
+        <h2 id="experience">Experience</h2>
+        <ul>
+          <li><h3>Algorithm internship</h3><p>Data preparation and model experiments</p></li>
+          <li><h3>Software development internship</h3></li>
+        </ul>
+      </section>
+    </div>
   </main>
 </body>
 </html>
